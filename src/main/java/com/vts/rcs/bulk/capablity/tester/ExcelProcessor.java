@@ -329,6 +329,7 @@ public class ExcelProcessor {
 
 			logger.info("RCS Enabled Contacts Size for {}: {}", operatorName, contactsArray.length());
 			String rcsEnabledFile = Paths.get(uploadDir, numberCapabilityInfo.getRcsEnabledFileName()).toString();
+			String rcsDisabledFile = Paths.get(uploadDir,numberCapabilityInfo.getRcsDisabledFileName()).toString();
 
 			for (int i = 0; i < contactsArray.length(); i++) {
 				String phoneNumber = contactsArray.optString(i, null);
